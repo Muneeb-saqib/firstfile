@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+</head>
+<body>
+    <h1>student information table</h1>
+    <table style="width:80%; border:2px solid black; border-collapse: collapse; margin: 20px auto;">
+        <thead>
+            <tr>
+                <th style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">student ID</th>
+                <th style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">NAME</th>
+                <TH style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">AGE</TH>
+                <TH style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">GENDER</TH>
+                <TH style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">MARKS</TH>
+                <TH style="background-color: #4CAF50; color: white; padding: 10px; font-size: 18px;  border 1px solid black;">CITY</TH>
+            </tr>
+        </thead>
+        <TBODY>
+            <tr>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">i252211</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">muneeb</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">19</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">male</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">4.0</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">arifwala</td>
+            </tr>
+            <tr>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">i2528751</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">basit</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">19</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">male</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">4.0</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">arifwala</td>
+            </tr>
+            <tr>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">i252324</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">abdl</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">19</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">male</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">4.0</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">sahiwal</td>
+            </tr>
+            <tr>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">i257654</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">ali</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">19</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">male</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">4.0</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">arifwala</td>
+            </tr>
+            <tr>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">i25322</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">ali</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">19</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">male</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">4.0</td>
+                <td style="text-align:center; padding: 8px; border: 1px solid #ddd;">lahore</td>
+            </tr>
+
+        </TBODY>
+    </table>
+    <button onclick="showStudentInfo()">Show Student Info</button>
+    <button onclick="showLabInfo()">Show Lab Info</button>
+     <button onclick="showCustomAlert()">Say Hi!</button>
+    <script>
+        function showStudentInfo() {
+    console.log("Displaying student information...");
+    window.alert("This webpage displays student records in an HTML table.");
+}
+    function showLabInfo() {
+    console.log("Displaying lab information...");
+    window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+}
+ function showCustomAlert() {
+    console.log("Displaying my name...");
+    window.alert("Hi! Muneeb");
+}
+</script>
+</body>
+</html>
